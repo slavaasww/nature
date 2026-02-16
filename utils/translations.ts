@@ -1,0 +1,226 @@
+
+import { Language } from "../types";
+
+export const translations = {
+  ru: {
+    heroTitle: "Leafy:\nPlant ID & Care",
+    heroSubtitle: "Мгновенно определяйте растения и получайте советы по уходу.",
+    btnPhoto: "Сделать фото",
+    btnGallery: "Загрузить из галереи",
+    analyzingTitle: "Определение...",
+    analyzingDesc: "Анализ ботанической базы данных",
+    errorTitle: "Ой!",
+    errorGeneric: "Мы не смогли определить растение. Пожалуйста, попробуйте еще раз с более четким фото.",
+    errorCamera: "Не удалось получить доступ к камере. Проверьте разрешения.",
+    errorLoad: "Не удалось загрузить изображение.",
+    btnRetry: "Попробовать снова",
+    btnClose: "Закрыть",
+    btnUnderstand: "Понятно",
+    btnScanAgain: "Сканировать еще",
+    historyTitle: "История",
+    historyEmptyTitle: "История пуста",
+    historyEmptyDesc: "Ваши сканирования появятся здесь",
+    toxicityWarning: "Осторожно: растение может быть токсичным!",
+    shareText: "Я определил это растение как",
+    shareCopied: "Карточка скопирована в буфер обмена!",
+    shareTextCopied: "Текст скопирован в буфер обмена!",
+    watermark: "Определено с помощью Leafy",
+    
+    // Favorites
+    favorites: "Избранное",
+    all: "Все",
+    favoritesEmpty: "Нет избранных",
+    favoritesEmptyDesc: "Добавьте растения в избранное, чтобы следить за ними",
+
+    // Labels
+    light: "Свет",
+    water: "Полив",
+    soil: "Почва",
+    careTips: "Советы по уходу",
+    toxicityPets: "Животные",
+    toxicityHumans: "Люди",
+    safe: "Безопасно",
+    harmful: "Вредно",
+    irritation: "Раздражение",
+    toxicIngestion: "Вредно при проглатывании",
+    toxicContact: "Возможно раздражение",
+    status: "Статус",
+    details: "Подробности",
+    diagnosis: "Диагноз",
+    symptoms: "Симптомы",
+    treatment: "Лечение",
+    diseaseDetected: "Обнаружена проблема",
+    forPets: "Для животных",
+    forHumans: "Для людей",
+    summary: "Сводка",
+    detailedInfo: "Детальная информация",
+
+    // Environmental
+    airQualityTitle: "Качество воздуха",
+    oxygenLabel: "Кислород (O₂)",
+    dustLabel: "Фильтрация пыли",
+
+    // Watering Schedule
+    waterAmount: "Объем воды",
+    waterFreq: "Частота",
+    setReminder: "Напомнить о поливе",
+    reminderSetTitle: "Напоминание установлено!",
+    reminderSetDesc: "Мы напомним вам полить растение через",
+    days: "дн.",
+    enableNotif: "Включите уведомления",
+    
+    // Reminder Customization
+    nextWaterDate: "Дата следующего полива",
+    reminderTime: "Время",
+    reminderSuccess: "Напоминание установлено на",
+    at: "в"
+  },
+  en: {
+    heroTitle: "Leafy:\nPlant ID & Care",
+    heroSubtitle: "Instantly identify plants and get care tips.",
+    btnPhoto: "Take Photo",
+    btnGallery: "Upload from Gallery",
+    analyzingTitle: "Identifying...",
+    analyzingDesc: "Analyzing botanical database",
+    errorTitle: "Oops!",
+    errorGeneric: "We couldn't identify the plant. Please try again with a clearer photo.",
+    errorCamera: "Could not access camera. Please check permissions.",
+    errorLoad: "Failed to load image.",
+    btnRetry: "Try Again",
+    btnClose: "Close",
+    btnUnderstand: "Got it",
+    btnScanAgain: "Scan Again",
+    historyTitle: "History",
+    historyEmptyTitle: "History is empty",
+    historyEmptyDesc: "Your scans will appear here",
+    toxicityWarning: "Caution: Plant might be toxic!",
+    shareText: "I identified this plant as",
+    shareCopied: "Card copied to clipboard!",
+    shareTextCopied: "Text copied to clipboard!",
+    watermark: "Identified with Leafy",
+
+    // Favorites
+    favorites: "Favorites",
+    all: "All",
+    favoritesEmpty: "No favorites",
+    favoritesEmptyDesc: "Add plants to favorites to track them",
+
+    // Labels
+    light: "Light",
+    water: "Water",
+    soil: "Soil",
+    careTips: "Care Tips",
+    toxicityPets: "Pets",
+    toxicityHumans: "Humans",
+    safe: "Safe",
+    harmful: "Harmful",
+    irritation: "Irritation",
+    toxicIngestion: "Harmful if ingested",
+    toxicContact: "Possible irritation",
+    status: "Status",
+    details: "Details",
+    diagnosis: "Diagnosis",
+    symptoms: "Symptoms",
+    treatment: "Treatment",
+    diseaseDetected: "Issue Detected",
+    forPets: "For Pets",
+    forHumans: "For Humans",
+    summary: "Summary",
+    detailedInfo: "Detailed Information",
+
+    // Environmental
+    airQualityTitle: "Air Quality",
+    oxygenLabel: "Oxygen (O₂)",
+    dustLabel: "Dust Filtration",
+
+    // Watering Schedule
+    waterAmount: "Water Amount",
+    waterFreq: "Frequency",
+    setReminder: "Remind me to water",
+    reminderSetTitle: "Reminder Set!",
+    reminderSetDesc: "We will remind you to water this plant in",
+    days: "days",
+    enableNotif: "Enable notifications",
+
+    // Reminder Customization
+    nextWaterDate: "Next Watering Date",
+    reminderTime: "Time",
+    reminderSuccess: "Reminder set for",
+    at: "at"
+  },
+  es: {
+    heroTitle: "Leafy:\nPlant ID & Care",
+    heroSubtitle: "Identifica plantas al instante y obtén consejos de cuidado.",
+    btnPhoto: "Tomar Foto",
+    btnGallery: "Galería",
+    analyzingTitle: "Identificando...",
+    analyzingDesc: "Analizando base de datos botánica",
+    errorTitle: "¡Vaya!",
+    errorGeneric: "No pudimos identificar la planta. Inténtalo de nuevo con una foto más clara.",
+    errorCamera: "No se pudo acceder a la cámara. Verifica los permisos.",
+    errorLoad: "Error al cargar la imagen.",
+    btnRetry: "Intentar de nuevo",
+    btnClose: "Cerrar",
+    btnUnderstand: "Entendido",
+    btnScanAgain: "Escanear otra vez",
+    historyTitle: "Historial",
+    historyEmptyTitle: "El historial está vacío",
+    historyEmptyDesc: "Tus escaneos aparecerán aquí",
+    toxicityWarning: "Precaución: ¡La planta puede ser tóxica!",
+    shareText: "Identifiqué esta planta como",
+    shareCopied: "¡Tarjeta copiada al portapapeles!",
+    shareTextCopied: "¡Texto copiado al portapapeles!",
+    watermark: "Identificado con Leafy",
+
+    // Favorites
+    favorites: "Favoritos",
+    all: "Todos",
+    favoritesEmpty: "Sin favoritos",
+    favoritesEmptyDesc: "Añade plantas a favoritos para seguirlas",
+
+    // Labels
+    light: "Luz",
+    water: "Agua",
+    soil: "Suelo",
+    careTips: "Consejos",
+    toxicityPets: "Mascotas",
+    toxicityHumans: "Humanos",
+    safe: "Seguro",
+    harmful: "Dañino",
+    irritation: "Irritación",
+    toxicIngestion: "Dañino si se ingiere",
+    toxicContact: "Posible irritación",
+    status: "Estado",
+    details: "Detalles",
+    diagnosis: "Diagnóstico",
+    symptoms: "Síntomas",
+    treatment: "Tratamiento",
+    diseaseDetected: "Problema detectado",
+    forPets: "Para Mascotas",
+    forHumans: "Para Humanos",
+    summary: "Resumen",
+    detailedInfo: "Información Detallada",
+
+    // Environmental
+    airQualityTitle: "Calidad del Aire",
+    oxygenLabel: "Oxígeno (O₂)",
+    dustLabel: "Filtración de Polvo",
+
+    // Watering Schedule
+    waterAmount: "Cantidad de Agua",
+    waterFreq: "Frecuencia",
+    setReminder: "Recordarme regar",
+    reminderSetTitle: "¡Recordatorio establecido!",
+    reminderSetDesc: "Te recordaremos regar esta planta en",
+    days: "días",
+    enableNotif: "Habilitar notificaciones",
+
+    // Reminder Customization
+    nextWaterDate: "Próximo Riego",
+    reminderTime: "Hora",
+    reminderSuccess: "Recordatorio establecido para",
+    at: "a las"
+  }
+};
+
+export const getTranslation = (lang: Language) => translations[lang];
